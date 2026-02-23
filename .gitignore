@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter / Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fabric environment artifacts
+*.whl
+
+# Power BI temp files
+*.pbix.tmp
+
+# MLflow local artifacts (if testing locally)
+mlruns/
+mlartifacts/
